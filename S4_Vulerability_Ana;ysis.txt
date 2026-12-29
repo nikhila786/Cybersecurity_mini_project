@@ -1,0 +1,25 @@
+CYBERSECURITY MINI PROJECT
+Exercise 4 – Vulnerability Analysis
+
+Tool Used: NIST National Vulnerability Database (NVD)
+
+Vulnerability 1:
+CVE ID: CVE-2011-2523
+Affected Product: vsftpd 2.3.4
+Description: Certain copies of vsftpd 2.3.4 contained a malicious backdoor that could open a shell on TCP port 6200.
+CVSS Score: 9.8
+Severity: Critical
+Recommendation: Remove affected software and install a trusted, secure version.
+
+Vulnerability 2:
+CVE ID: CVE-2007-2447
+Affected Product: Samba 3.0.0 through 3.0.25rc3
+Description: Improper handling of shell metacharacters could allow remote command execution under specified conditions.
+CVSS Score: 6.0
+Severity: Medium
+Recommendation: Upgrade Samba and review vulnerable configurations.
+
+Conclusion:
+Two publicly documented vulnerabilities were researched using NVD.
+
+Note: Research findings do not independently confirm that the target is vulnerable.

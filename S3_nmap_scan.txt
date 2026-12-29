@@ -1,0 +1,40 @@
+CYBERSECURITY MINI PROJECT
+Exercise 3 – Host Discovery and Nmap Scanning
+
+Attacker Environment: Online Kali Linux Simulator
+Target Machine: Metasploitable 2
+Target IP: 10.10.10.11
+
+Tools Used:
+Nmap
+
+Commands performed:
+
+1. nmap 10.10.10.11
+   Purpose: Basic port scanning.
+
+2. nmap -sV 10.10.10.11
+   Purpose: Service version detection.
+
+3. nmap -p- 10.10.10.11
+   Purpose: Scanning all TCP ports.
+
+Findings:
+Several open ports and services were identified, including:
+
+- FTP
+- SSH
+- Telnet
+- HTTP
+- Samba
+- MySQL
+- PostgreSQL
+- VNC
+- IRC
+- NFS
+
+Result:
+The target host was online and multiple network services were detected.
+
+Note:
+Actual scan outputs should be attached or copied from the terminal results.

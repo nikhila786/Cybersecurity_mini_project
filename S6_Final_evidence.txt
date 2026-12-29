@@ -1,0 +1,34 @@
+CYBERSECURITY MINI PROJECT
+Exercise 6 – Final Lab Evidence
+
+Attacker Environment: Online Kali Linux Simulator
+Target Machine: Metasploitable 2
+Target IP: 10.10.10.11
+
+Tools Used:
+
+1. Kali Linux
+2. Nmap
+3. NIST National Vulnerability Database
+
+Activities Completed:
+
+1. Basic Linux commands.
+2. Passive reconnaissance research.
+3. Host discovery and port scanning.
+4. Service version detection.
+5. Vulnerability research.
+6. Challenge service identification.
+
+Important Findings:
+
+- Multiple open network ports were identified.
+- FTP and Samba vulnerabilities were researched.
+- NFS, MySQL and VNC services were identified.
+- Security recommendations were documented.
+
+Conclusion:
+The practical exercises provided experience in network reconnaissance, service discovery and vulnerability assessment.
+
+Environment Note:
+The practical work was performed using an online Kali Linux simulator. The target was Metasploitable 2 at 10.10.10.11.

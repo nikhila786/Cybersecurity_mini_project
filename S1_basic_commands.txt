@@ -1,0 +1,22 @@
+CYBERSECURITY MINI PROJECT
+Exercise 1 – Basic Commands
+
+Environment: Online Kali Linux Simulator
+Target: Metasploitable 2
+Target IP: 10.10.10.11
+
+Commands performed:
+
+1. pwd
+Purpose: Displays the current working directory.
+
+2. whoami
+Purpose: Displays the current logged-in user.
+
+3. ls
+Purpose: Lists files and directories.
+
+4. ip addr
+Purpose: Displays network interface and IP address information.
+
+Status: Commands executed successfully.

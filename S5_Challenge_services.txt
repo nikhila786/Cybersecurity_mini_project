@@ -1,0 +1,32 @@
+CYBERSECURITY MINI PROJECT
+Exercise 5 – Challenge Services
+
+Target: Metasploitable 2
+Target IP: 10.10.10.11
+Tool: Nmap
+
+Services identified:
+
+1. NFS
+   Port: 2049
+   Status: Open
+   Purpose: Network File System service.
+
+2. MySQL
+   Port: 3306
+   Status: Open
+   Purpose: Database management service.
+
+3. VNC
+   Port: 5900
+   Status: Open
+   Purpose: Remote desktop access service.
+
+Additional services observed:
+IRC – Port 6667
+PostgreSQL – Port 5432
+
+Conclusion:
+Multiple network services were discovered. Exposed services should be reviewed and access restricted where necessary.
+
+Note: Service discovery does not confirm exploitable vulnerabilities.

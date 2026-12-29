@@ -1,0 +1,23 @@
+CYBERSECURITY MINI PROJECT
+Exercise 2 – Passive Reconnaissance
+
+Target Domain: nmap.org
+
+Method:
+Public WHOIS and DNS lookup websites.
+
+Checks performed:
+
+1. WHOIS lookup – Domain registration information.
+2. DNS A record – Domain IP address.
+3. DNS MX record – Mail server information.
+4. DNS NS record – Name server information.
+
+Purpose:
+To understand how publicly available domain information can help security analysts identify internet infrastructure.
+
+Security Note:
+Only public records were checked. No active scanning or exploitation was performed.
+
+Status: Four online lookups completed.
+Actual lookup values: To be added from screenshots.
